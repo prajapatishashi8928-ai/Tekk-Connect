@@ -32,7 +32,7 @@ window.SITE = {
   description: "Tekk Connect is Shashikant's portfolio and digital garden: IoT, AI and web projects, plus clear study notes on Python, DBMS, Java and embedded systems.",
 
   // >>> CHANGE after you deploy (used for sharing previews and sitemap) <<<
-  url: "https://Shashikant-dev.github.io/Tekk -connect/",
+  url: " https://prajapatishashi8928-ai.github.io/Tekk-Connect/",
 
   // >>> PLACEHOLDERS: swap for your real details <<<
   email: "prajapatishashi8928@gmail.com",

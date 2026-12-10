@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace with your real address after deploying
-Sitemap: https://Shashikant-dev.github.io/Tekk -connect/sitemap.xml
+Sitemap:  https://prajapatishashi8928-ai.github.io/Tekk-Connect/
