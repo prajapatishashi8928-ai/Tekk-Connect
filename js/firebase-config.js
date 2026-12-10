@@ -23,10 +23,11 @@
    ========================================================= */
 
 window.FIREBASE_CONFIG = {
-  apiKey: "PASTE_YOUR_API_KEY",
-  authDomain: "PASTE_YOUR_PROJECT.firebaseapp.com",
-  projectId: "PASTE_YOUR_PROJECT_ID",
-  storageBucket: "PASTE_YOUR_PROJECT.appspot.com",
-  messagingSenderId: "PASTE_YOUR_SENDER_ID",
-  appId: "PASTE_YOUR_APP_ID"
+  apiKey: "AIzaSyCqXMbOUK5kjTEFBpI9s3E0wyOXsVWu3h8",
+  authDomain: "tech-connect-bdb6d.firebaseapp.com",
+  projectId: "tech-connect-bdb6d",
+  storageBucket: "tech-connect-bdb6d.firebasestorage.app",
+  messagingSenderId: "146512095695",
+  appId: "1:146512095695:web:ec6e17c7e8bc766d70caba",
+  measurementId: "G-5PT875D1ZV"
 };
