@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your real address after deploying
+Sitemap: https://Shashikant-dev.github.io/Tekk -connect/sitemap.xml

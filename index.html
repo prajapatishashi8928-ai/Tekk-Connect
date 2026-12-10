@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tekk Connect — Projects, Notes &amp; Tekk  Garden</title>
+  <meta name="description" content="Tekk Connect is Shashikant's portfolio and digital garden: IoT, AI and web projects, plus clear study notes on Python, DBMS, Java and embedded systems.">
+  <meta name="theme-color" content="#0B0D10">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Security: Content Security Policy (blocks injected/inline scripts; allows only what the site needs).
+       When you deploy, also keep the site on HTTPS (GitHub Pages does this for you). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://formspree.io; frame-src https://*.firebaseapp.com https://accounts.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io mailto:">
+
+  <!-- SEO / sharing (update the URL after you deploy; app.js also updates these per page) -->
+  <link rel="canonical" href="https://Shashikant-dev.github.io/Tekk -connect/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tekk Connect">
+  <meta property="og:title" content="Tekk Connect — Projects, Notes &amp; Tekk  Garden">
+  <meta property="og:description" content="IoT, AI and web projects plus clear study notes by Shashikant.">
+  <meta property="og:url" content="https://Shashikant-dev.github.io/Tekk -connect/">
+  <meta property="og:image" content="https://Shashikant-dev.github.io/Tekk -connect/images/smart-bridge.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tekk Connect — Projects, Notes &amp; Tekk  Garden">
+  <meta name="twitter:description" content="IoT, AI and web projects plus clear study notes by Shashikant.">
+  <meta name="twitter:image" content="https://Shashikant-dev.github.io/Tekk -connect/images/smart-bridge.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Tekk Connect","url":"https://Shashikant-dev.github.io/Tekk -connect/","author":{"@type":"Person","name":"Shashikant"}}
+  </script>
+
+  <!-- Favicon (inline, no extra file) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2306B6D4'/%3E%3Cstop offset='1' stop-color='%236366F1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='%230B0D10'/%3E%3Cpath d='M13 11l-5 5 5 5M19 11l5 5-5 5' stroke='url(%23g)' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Fonts (optional: the site falls back to system fonts when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- shared gradient for logos -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="tcg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#06B6D4"/><stop offset="1" stop-color="#6366F1"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#view">Skip to content</a>
+
+  <!-- Intro loader -->
+  <div id="loader" aria-hidden="true">
+    <svg class="ld-logo" viewBox="0 0 32 32" fill="none">
+      <rect x="1.5" y="1.5" width="29" height="29" rx="9" stroke="url(#tcg)" stroke-width="2.2"/>
+      <path d="M13 11l-5 5 5 5M19 11l5 5-5 5" stroke="url(#tcg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="16" cy="16" r="1.8" fill="url(#tcg)"/>
+    </svg>
+    <div class="ld-name">Tekk  <span class="grad-text">Connect</span></div>
+    <div class="ld-bar"><span></span></div>
+  </div>
+
+  <!-- Page-transition curtain -->
+  <div id="curtain" aria-hidden="true">
+    <div class="c1"></div>
+    <div class="c2"><div class="c-brand">Tekk  <span class="grad-text">Connect</span></div></div>
+  </div>
+
+  <div id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#/" aria-label="Tekk Connect home">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="29" height="29" rx="9" stroke="url(#tcg)" stroke-width="2.4"/>
+          <path d="M13 11l-5 5 5 5M19 11l5 5-5 5" stroke="url(#tcg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="1.8" fill="url(#tcg)"/>
+        </svg>
+        <span>Tekk  <b>Connect</b></span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="#/" data-route="">Home</a>
+        <a href="#/projects" data-route="projects">Projects</a>
+        <a href="#/notes" data-route="notes">Tech  Notes</a>
+        <a href="#/about" data-route="about">About</a>
+        <a href="#/contact" data-route="contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-btn" type="button" aria-label="Toggle light and dark theme"></button>
+        <div id="auth-slot"></div>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="#/"><span>Tekk  <b>Connect</b></span></a>
+          <p style="margin-top:12px">Projects, study notes and Tech  writing by Shashikant. Built to be fast, readable and easy to grow.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#/projects">Projects</a></li>
+            <li><a href="#/notes">Tech  Notes</a></li>
+            <li><a href="#/about">About</a></li>
+            <li><a href="#/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul id="foot-links"></ul>
+        </div>
+      </div>
+      <div class="copy">
+        <span>&copy; <span id="year"></span> Tekk Connect · Shashikant</span>
+        <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="icon-btn" id="to-top" type="button" aria-label="Back to top"></button>
+
+  <div class="card" id="notice" role="dialog" aria-label="Storage notice">
+    <p>This site stores your theme choice, and your sign-in if you log in, in your browser. No ads and no tracking cookies. <a href="privacy.html">Details</a></p>
+    <button class="btn btn-primary btn-sm" id="notice-ok" type="button">Got it</button>
+  </div>
+
+  <!-- Login modal (filled by app.js) -->
+  <div class="modal-bg" id="login-bg" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="login-title" id="login-modal"></div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Plain scripts (not modules) so double-clicking index.html works offline -->
+  <script src="js/data.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/app.js"></script>
+  <noscript><div style="position:relative;z-index:5;padding:120px 24px;text-align:center">Tekk Connect needs JavaScript to show projects and notes.</div></noscript>
+</body>
+</html>
